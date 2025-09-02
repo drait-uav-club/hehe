@@ -42,8 +42,9 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-r from-sky-400 to-blue-500 rounded-full flex items-center justify-center">
+            <div className="w-10 h-10 bg-gradient-rounded-full flex items-center justify-center">
               <Plane className="w-6 h-6 text-white" />
+              <img src ="club-logo.png"></img>
             </div>
             <span className="text-xl font-bold text-white">UAV CLUB</span>
           </Link>
