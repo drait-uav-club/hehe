@@ -5,7 +5,7 @@ import { motion } from "framer-motion"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { Menu, X, Search, Plane, Facebook, Linkedin, Youtube, Instagram } from "lucide-react"
+import { Menu, X, Search, Plane } from "lucide-react"
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -18,6 +18,16 @@ export function Navbar() {
     window.addEventListener("scroll", handleScroll)
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
+
+  // === Configure your social links here ===
+  // If any value is an empty string, that icon will be hidden.
+  const socialLinks = {
+    facebook: "https://www.facebook.com/share/19RBUXrhzF/?mibextid=wwXIfr", // update if you have a different FB page
+    linkedin: "https://www.linkedin.com/company/uav-club-drait/", // <-- PUT YOUR CORRECT LINKEDIN URL HERE (e.g. "https://www.linkedin.com/company/your-company/"). If empty, LinkedIn icon will be hidden.
+    youtube: "https://youtube.com/@uavclubdrait?si=w9NE9PziMyab9Fcf",
+    instagram: "https://www.instagram.com/uav_dr.ait?igsh=MW1hZTRkamhoZmJ3eA==",
+  }
+  // ========================================
 
   const navItems = [
     { name: "HOME", href: "/" },
@@ -44,17 +54,72 @@ export function Navbar() {
           <Link href="/" className="flex items-center space-x-2">
             <div className="w-10 h-10 bg-gradient-rounded-full flex items-center justify-center">
               <Plane className="w-6 h-6 text-white" />
-              <img src ="club-logo.png"></img>
+              <img src="/club-logo.png" alt="UAV Club Logo" className="w-8 h-8 object-contain" />
             </div>
             <span className="text-xl font-bold text-white">UAV CLUB</span>
           </Link>
 
-          {/* Social Icons */}
+          {/* Social Icons (desktop) */}
           <div className="hidden md:flex items-center space-x-4">
-            <Facebook className="w-5 h-5 text-sky-300 hover:text-white cursor-pointer transition-colors" />
-            <Linkedin className="w-5 h-5 text-sky-300 hover:text-white cursor-pointer transition-colors" />
-            <Youtube className="w-5 h-5 text-sky-300 hover:text-white cursor-pointer transition-colors" />
-            <Instagram className="w-5 h-5 text-sky-300 hover:text-white cursor-pointer transition-colors" />
+            {socialLinks.facebook && (
+              <a
+                href={socialLinks.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="UAV Club Facebook"
+              >
+                <img
+                  src="/facebook-logo.png"
+                  alt="Facebook"
+                  className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                />
+              </a>
+            )}
+
+            {socialLinks.linkedin && (
+              <a
+                href={socialLinks.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="UAV Club LinkedIn"
+              >
+                <img
+                  src="/linkedin-logo.png"
+                  alt="LinkedIn"
+                  className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                />
+              </a>
+            )}
+
+            {socialLinks.youtube && (
+              <a
+                href={socialLinks.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="UAV Club YouTube"
+              >
+                <img
+                  src="/youtube-logo.png"
+                  alt="YouTube"
+                  className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                />
+              </a>
+            )}
+
+            {socialLinks.instagram && (
+              <a
+                href={socialLinks.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="UAV Club Instagram"
+              >
+                <img
+                  src="/instagram-logo.png"
+                  alt="Instagram"
+                  className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                />
+              </a>
+            )}
           </div>
 
           {/* Search Bar */}
@@ -77,13 +142,18 @@ export function Navbar() {
                 className="text-sm font-medium text-sky-300 hover:text-white transition-colors relative group"
               >
                 {item.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-sky-400 transition-all duration-300 group-hover:w-full"></span>
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-sky-400 transition-all duration-300 group-hover:w-full" />
               </Link>
             ))}
           </div>
 
           {/* Mobile menu button */}
-          <Button variant="ghost" size="sm" className="lg:hidden text-white" onClick={() => setIsOpen(!isOpen)}>
+          <Button
+            variant="ghost"
+            size="sm"
+            className="lg:hidden text-white"
+            onClick={() => setIsOpen(!isOpen)}
+          >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </Button>
         </div>
@@ -106,11 +176,67 @@ export function Navbar() {
                 {item.name}
               </Link>
             ))}
+
             <div className="flex items-center space-x-4 mt-4 pt-4 border-t border-sky-300/20">
-              <Facebook className="w-5 h-5 text-sky-300" />
-              <Linkedin className="w-5 h-5 text-sky-300" />
-              <Youtube className="w-5 h-5 text-sky-300" />
-              <Instagram className="w-5 h-5 text-sky-300" />
+              {socialLinks.facebook && (
+                <a
+                  href={socialLinks.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="UAV Club Facebook"
+                >
+                  <img
+                    src="/facebook-logo.png"
+                    alt="Facebook"
+                    className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                  />
+                </a>
+              )}
+
+              {socialLinks.linkedin && (
+                <a
+                  href={socialLinks.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="UAV Club LinkedIn"
+                >
+                  <img
+                    src="/linkedin-logo.png"
+                    alt="LinkedIn"
+                    className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                  />
+                </a>
+              )}
+
+              {socialLinks.youtube && (
+                <a
+                  href={socialLinks.youtube}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="UAV Club YouTube"
+                >
+                  <img
+                    src="/youtube-logo.png"
+                    alt="YouTube"
+                    className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                  />
+                </a>
+              )}
+
+              {socialLinks.instagram && (
+                <a
+                  href={socialLinks.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="UAV Club Instagram"
+                >
+                  <img
+                    src="/instagram-logo.png"
+                    alt="Instagram"
+                    className="w-6 h-6 rounded-lg hover:opacity-80 transition-opacity cursor-pointer"
+                  />
+                </a>
+              )}
             </div>
           </motion.div>
         )}
