@@ -10,31 +10,31 @@ import Image from "next/image"
 export default function TeamPage() {
   const leadership = [
     {
-      name: "Hismith",
-      role: "President",
-      specialization: "Non-Tech lead",
+      name: "Shreevasta Kanala",
+      role: "Club Lead",
+      specialization: "Aeronautical Dept.",
       image: "/placeholder.svg?height=300&width=300",
       bio: "Leading UAV innovation with 5+ years in autonomous flight systems",
       achievements: ["National Champion 2023", "AI Innovation Award"],
-      skills: ["Machine Learning", "Flight Control", "Team Leadership"],
+      skills:["CFD Analysis", "Design Optimization", "Project Management"],
     },
     {
-      name: "Shreevastav",
-      role: "Vice President",
-      specialization: "Aerodynamics",
+      name:  "Hishmith V Vardhan",
+      role: "Tech lead",
+      specialization: "Mech Dept.",
       image: "/placeholder.svg?height=300&width=300",
       bio: "Expert in aerodynamic design and performance optimization",
       achievements: ["Best Design Award 2023", "Research Publication"],
-      skills: ["CFD Analysis", "Design Optimization", "Project Management"],
+      skills:["Embedded Systems", "PCB Design", "Control Theory"],
     },
     {
-      name: "Venkat",
-      role: "Technical Lead",
-      specialization: "Computer Science and Buisness system",
+      name: "Venkat P",
+      role: "Software Lead",
+      specialization: "CSE Dept.",
       image: "/placeholder.svg?height=300&width=300",
       bio: "Specializing in flight control systems and embedded programming",
       achievements: ["Innovation in Controls 2022", "Patent Holder"],
-      skills: ["Embedded Systems", "PCB Design", "Control Theory"],
+      skills: ["Machine Learning", "Flight Control", "Team Leadership"],
     },
   ]
 
@@ -42,30 +42,30 @@ export default function TeamPage() {
     {
       name: "Design Team",
       icon: Wrench,
-      members: 12,
+      members: 6,
       description: "Responsible for mechanical design, aerodynamics, and structural analysis",
       projects: ["Racing Drone Frame", "Delivery System Design", "Weather-Resistant Housing"],
     },
     {
       name: "Software Team",
       icon: Code,
-      members: 15,
+      members: 4,
       description: "Develops flight control software, AI algorithms, and ground station applications",
       projects: ["Autonomous Navigation", "Computer Vision", "Mission Planning Software"],
     },
     {
       name: "Electronics Team",
       icon: Star,
-      members: 10,
+      members: 6,
       description: "Handles PCB design, sensor integration, and power systems",
       projects: ["Flight Controller PCB", "Sensor Fusion System", "Power Management"],
     },
     {
-      name: "Competition Team",
+      name: "Marketing Team",
       icon: Award,
-      members: 8,
-      description: "Focuses on competition preparation and performance optimization",
-      projects: ["Racing Optimization", "Competition Strategy", "Performance Analysis"],
+      members: 6,
+      description: "Focuses on competition preparation ,fundings and promotions",
+      projects: ["Racing Optimization", "Competition Strategy", "Performance Analysis","promotions and recuritmensts"],
     },
   ]
 
@@ -270,7 +270,8 @@ export default function TeamPage() {
             </div>
 
             <Button size="lg" className="bg-sky-500 hover:bg-sky-600 text-white">
-              Apply Now
+              
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQ96GDpfh6EFOgAK10TTdpnJJ2f6VogFyZ_IxFge3zgq6VAQ/viewform?fbclid=PAb21jcAMqpj5leHRuA2FlbQIxMQABp9PNdX7s_6HA1PNXsYXFlobZQ5GWzbjEv0mgQN3-MTNU2Uu7ZuLXRVwEWjRm_aem_UkC33OUtGxuopcXj_DinQQ">Apply Now</a>
             </Button>
           </motion.div>
         </div>

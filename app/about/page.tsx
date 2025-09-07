@@ -137,12 +137,12 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 <div>
                   <p className="text-sky-200 text-lg leading-relaxed mb-6">
-                    Founded in 2021 by a group of 12 passionate engineering students, the UAV Club began as a small
-                    workshop in a garage. What started as weekend experiments with basic quadcopters has evolved into a
+                    Founded in 2023 by a group of 3 passionate engineering students, the UAV Club began as a small
+                    workshop . What started as weekend experiments with basic quadcopters has evolved into a
                     sophisticated research and development organization.
                   </p>
                   <p className="text-sky-200 text-lg leading-relaxed mb-6">
-                    Our breakthrough came in 2022 when our search and rescue drone successfully located missing hikers,
+                    Our breakthrough came in 2024 when our search and rescue drone successfully located missing hikers,
                     leading to our first partnership with emergency services. This real-world impact validated our
                     mission and attracted talented individuals from diverse backgrounds.
                   </p>
