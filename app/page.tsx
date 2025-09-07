@@ -168,9 +168,6 @@ export default function HomePage() {
               { name: "Sponsor 1", logo: "/sponsor1_logo.png" },
               { name: "Sponsor 2", logo: "/sponsor2_logo.png" },
               { name: "Sponsor 3", logo: "/sponsor3_logo.png" },
-              { name: "Sponsor 4", logo: "/sponsor4_logo.png" },
-              { name: "Sponsor 5", logo: "/sponsor5_logo.png" },
-              { name: "Sponsor 6", logo: "/sponsor6_logo.png" },
             ].map((sponsor, index) => (
               <motion.div
                 key={index}
