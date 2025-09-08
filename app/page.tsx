@@ -165,9 +165,9 @@ export default function HomePage() {
             }}
           >
             {[
-              { name: "Sponsor 1", logo: "/sponsor1_logo.png" },
-              { name: "Sponsor 2", logo: "/sponsor2_logo.png" },
-              { name: "Sponsor 3", logo: "/sponsor3_logo.png" },
+              { name: "matlabs", logo: "/sponsors1.png" },
+              { name: "Ansys", logo: "/sponsors2.png" },
+              { name: "solidworks", logo: "/sponsors3.png" },
             ].map((sponsor, index) => (
               <motion.div
                 key={index}
@@ -180,8 +180,8 @@ export default function HomePage() {
                 <Image
                   src={sponsor.logo} // Replace with actual logo paths
                   alt={`${sponsor.name} Logo`}
-                  width={150}
-                  height={150}
+                  width={888}
+                  height={888}
                   className="w-24 h-24 mx-auto object-contain mb-4"
                 />
                 <h3 className="text-xl font-bold text-white">{sponsor.name}</h3>

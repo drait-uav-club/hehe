@@ -13,7 +13,7 @@ export default function TeamPage() {
       name: "Shreevasta Kanala",
       role: "Club Lead",
       specialization: "Aeronautical Dept.",
-      image: "/placeholder.svg?height=300&width=300",
+      image: "/gay.png?height=300&width=300",
       bio: "Leading UAV innovation with 5+ years in autonomous flight systems",
       achievements: ["National Champion 2023", "AI Innovation Award"],
       skills:["CFD Analysis", "Design Optimization", "Project Management"],
@@ -26,15 +26,6 @@ export default function TeamPage() {
       bio: "Expert in aerodynamic design and performance optimization",
       achievements: ["Best Design Award 2023", "Research Publication"],
       skills:["Embedded Systems", "PCB Design", "Control Theory"],
-    },
-    {
-      name: "Venkat P",
-      role: "Software Lead",
-      specialization: "CSE Dept.",
-      image: "/placeholder.svg?height=300&width=300",
-      bio: "Specializing in flight control systems and embedded programming",
-      achievements: ["Innovation in Controls 2022", "Patent Holder"],
-      skills: ["Machine Learning", "Flight Control", "Team Leadership"],
     },
   ]
 
