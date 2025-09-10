@@ -16,16 +16,16 @@ export default function TeamPage() {
       image: "/gay.png?height=300&width=300",
       bio: "Leading UAV innovation with 5+ years in autonomous flight systems",
       achievements: ["National Champion 2023", "AI Innovation Award"],
-      skills:["CFD Analysis", "Design Optimization", "Project Management"],
+      skills: ["CFD Analysis", "Design Optimization", "Project Management"],
     },
     {
-      name:  "Hishmith V Vardhan",
-      role: "Tech lead",
+      name: "Hishmith V Vardhan",
+      role: "Tech Lead",
       specialization: "Mech Dept.",
       image: "/placeholder.svg?height=300&width=300",
       bio: "Expert in aerodynamic design and performance optimization",
       achievements: ["Best Design Award 2023", "Research Publication"],
-      skills:["Embedded Systems", "PCB Design", "Control Theory"],
+      skills: ["Embedded Systems", "PCB Design", "Control Theory"],
     },
   ]
 
@@ -55,8 +55,8 @@ export default function TeamPage() {
       name: "Marketing Team",
       icon: Award,
       members: 6,
-      description: "Focuses on competition preparation ,fundings and promotions",
-      projects: ["Racing Optimization", "Competition Strategy", "Performance Analysis","promotions and recuritmensts"],
+      description: "Focuses on competition preparation, fundings and promotions",
+      projects: ["Racing Optimization", "Competition Strategy", "Performance Analysis", "Promotions and Recruitments"],
     },
   ]
 
@@ -261,8 +261,13 @@ export default function TeamPage() {
             </div>
 
             <Button size="lg" className="bg-sky-500 hover:bg-sky-600 text-white">
-              
-              <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQ96GDpfh6EFOgAK10TTdpnJJ2f6VogFyZ_IxFge3zgq6VAQ/viewform?fbclid=PAb21jcAMqpj5leHRuA2FlbQIxMQABp9PNdX7s_6HA1PNXsYXFlobZQ5GWzbjEv0mgQN3-MTNU2Uu7ZuLXRVwEWjRm_aem_UkC33OUtGxuopcXj_DinQQ">Apply Now</a>
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSeQ96GDpfh6EFOgAK10TTdpnJJ2f6VogFyZ_IxFge3zgq6VAQ/viewform?fbclid=PAb21jcAMqpj5leHRuA2FlbQIxMQABp9PNdX7s_6HA1PNXsYXFlobZQ5GWzbjEv0mgQN3-MTNU2Uu7ZuLXRVwEWjRm_aem_UkC33OUtGxuopcXj_DinQQ"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Apply Now
+              </a>
             </Button>
           </motion.div>
         </div>
