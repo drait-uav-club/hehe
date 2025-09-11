@@ -6,18 +6,20 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { Trophy, Calendar, MapPin, Users, Award } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
 export default function CompetitionsPage() {
   const competitions = [
     {
       title: "NIDAR",
-      date: "2nd week of september, 2025",
+      date: "2nd week of September, 2025",
       location: "NCR region",
       status: "upcoming",
       prize: "$7200",
       participants: "200+",
       description: "The ultimate test of speed and precision in drone racing",
       image: "competition.png",
+      link: "https://nidar.org.in/",
     },
     {
       title: "Aerothon",
@@ -28,9 +30,10 @@ export default function CompetitionsPage() {
       participants: "150+",
       description: "Showcase your AI-powered autonomous navigation systems",
       image: "aerothon.png",
+      link: "https://saeindia.org/aerothon2025/",
     },
     {
-      title: "Delivery Drone Olympics",
+      title: "National Aeromodeling Competition 2024-25",
       date: "May 10-12, 2024",
       location: "Logistics Hub, Chicago",
       status: "upcoming",
@@ -38,6 +41,7 @@ export default function CompetitionsPage() {
       participants: "180+",
       description: "Precision delivery challenges in urban environments",
       image: "/placeholder.svg?height=300&width=400",
+      link: "/competitions/delivery-drone-olympics",
     },
   ]
 
@@ -91,7 +95,7 @@ export default function CompetitionsPage() {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 whileHover={{ y: -10 }}
               >
-                <Card className="bg-white/10 backdrop-blur-sm border-sky-300/20 text-white h-full">
+                <Card className="bg-white/10 backdrop-blur-sm border-sky-300/20 text-white h-full flex flex-col">
                   <div className="relative">
                     <Image
                       src={comp.image || "/placeholder.svg"}
@@ -103,14 +107,14 @@ export default function CompetitionsPage() {
                     <Badge
                       className={`absolute top-4 right-4 ${comp.status === "upcoming" ? "bg-sky-500" : "bg-green-500"}`}
                     >
-                      {comp.status === "upcoming" ? "Upcoming" : "Registration Open"}
+                      {comp.status === "upcoming" ? "Upcoming" : "Registration Closed"}
                     </Badge>
                   </div>
                   <CardHeader>
                     <CardTitle className="text-xl text-white">{comp.title}</CardTitle>
                     <CardDescription className="text-sky-200">{comp.description}</CardDescription>
                   </CardHeader>
-                  <CardContent className="space-y-4">
+                  <CardContent className="flex flex-col flex-grow space-y-4">
                     <div className="flex items-center space-x-2 text-sky-200">
                       <Calendar className="w-4 h-4" />
                       <span>{comp.date}</span>
@@ -127,7 +131,15 @@ export default function CompetitionsPage() {
                       <Users className="w-4 h-4" />
                       <span>{comp.participants} Expected</span>
                     </div>
-                    <Button className="w-full bg-sky-500 hover:bg-sky-600 text-white">Register Now</Button>
+
+                    {/* Register Button */}
+                    <div className="mt-auto pt-4">
+                      <Link href={comp.link}>
+                        <Button className="w-full bg-sky-500 hover:bg-sky-600 text-white">
+                          more details
+                        </Button>
+                      </Link>
+                    </div>
                   </CardContent>
                 </Card>
               </motion.div>

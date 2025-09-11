@@ -262,11 +262,9 @@ export default function TeamPage() {
 
             <Button size="lg" className="bg-sky-500 hover:bg-sky-600 text-white">
               <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSeQ96GDpfh6EFOgAK10TTdpnJJ2f6VogFyZ_IxFge3zgq6VAQ/viewform?fbclid=PAb21jcAMqpj5leHRuA2FlbQIxMQABp9PNdX7s_6HA1PNXsYXFlobZQ5GWzbjEv0mgQN3-MTNU2Uu7ZuLXRVwEWjRm_aem_UkC33OUtGxuopcXj_DinQQ"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Apply Now
+                
+            
+                href="https://docs.google.com/forms/d/e/1FAIpQLSeQ96GDpfh6EFOgAK10TTdpnJJ2f6VogFyZ_IxFge3zgq6VAQ/viewform?fbclid=PAb21jcAMqpj5leHRuA2FlbQIxMQABp9PNdX7s_6HA1PNXsYXFlobZQ5GWzbjEv0mgQN3-MTNU2Uu7ZuLXRVwEWjRm_aem_UkC33OUtGxuopcXj_DinQQ" target="_blank" rel="noopener noreferrer">Apply Now
               </a>
             </Button>
           </motion.div>
