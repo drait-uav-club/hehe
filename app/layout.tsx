@@ -24,9 +24,8 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
-      {/* v0 – built-with badge */}
-  <div dangerouslySetInnerHTML={{ __html: `<div id="v0-built-with-button-6ad75092-1303-4f76-9dc9-ba0361a6179f" style="
-border: 1px solid hsl(0deg 0% 100% / 12%);
+      {}
+  <div dangerouslySetInnerHTML={{ __html: `<div;
 position: fixed;
 bottom: 24px;
 right: 24px;
@@ -45,19 +44,7 @@ align-items: center;
 gap: 4px;
 font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 ">
-<a
-  href="https://v0.dev/chat/api/open/built-with-v0/b_WAPfo423wMs"
-  target="_blank"
-  rel="noopener noreferrer"
-  style="
-    color: inherit;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  "
->
-  Built with
+
   <svg
     fill="currentColor"
     viewBox="0 0 40 20"
@@ -104,7 +91,7 @@ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
 ">
-  v0
+  
 </span>
 </div>` }} />
 </body>
